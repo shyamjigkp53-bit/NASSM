@@ -1,0 +1,7 @@
+Flask
+requests
+urllib3
+pycryptodome
+cryptography
+itsdangerous
+Werkzeug
